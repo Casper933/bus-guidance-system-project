@@ -75,12 +75,12 @@ public class BusUnitTest {
 
     // B3 Driver aged exactly 50 on a bus with capacity exactly 50 should be eligible
     @Test
-    void testB3_DriverAge50_Capacity50_ShouldReturnTrue() {
-        Driver driver = new Driver("23@#abcdAB", "John", 10,
-                "Heavy", "12|Main St|Melbourne|VIC|Australia", "15-06-1975");
-        Bus bus = new Bus("12345678", 50, 80.0, "Diesel");
-        assertTrue(bus.isDriverEligible(driver));
-    }
+void testB3_DriverAge50_Capacity50_ShouldReturnTrue() {
+    Driver driver = new Driver("23@#abcdAB", "John", 10,
+            "Heavy", "12|Main St|Melbourne|VIC|Australia", birthdateForAge(50));
+    Bus bus = new Bus("12345678", 50, 80.0, "Diesel");
+    assertTrue(bus.isDriverEligible(driver));
+}
 
     // B3 Driver older than 50 on a bus with capacity 50 or more should not be eligible
     @Test
