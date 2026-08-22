@@ -1,6 +1,6 @@
 # 🚌 Intelligent Bus Driver Guidance System
 
-This project is a Java/Maven application developed as part of a Software Testing assignment at RMIT University, focused on managing bus drivers and buses with strict validation rules, backed by unit testing, integration testing, and CI/CD via GitHub Actions.
+This project is a Java/Maven application developed as part of a Software Engineering assignment at RMIT University, focused on managing bus drivers and buses with strict validation rules, backed by unit testing, integration testing, and CI/CD via GitHub Actions.
 
 ## 📂 Project Summary
 
