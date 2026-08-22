@@ -5,7 +5,10 @@ import static org.junit.jupiter.api.Assertions.*;
 
 // Unit Test Cases for Bus Class
 public class BusUnitTest {
-
+private static String birthdateForAge(int age) {
+    java.time.LocalDate birth = java.time.LocalDate.now().minusYears(age);
+    return birth.format(java.time.format.DateTimeFormatter.ofPattern("dd-MM-yyyy"));
+}
     // ── B1: Bus ID Rules ──────────────────────────────────────────────────────
 
     // B1 Valid 8-digit bus ID should be accepted
